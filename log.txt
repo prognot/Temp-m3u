@@ -1,3 +1,3 @@
-2026-12-22 06:17:15,060 - debug - URL Streams https://www.youtube.com/@Coulthard_Channel/live: {}
-2026-12-22 06:17:15,575 - error - URL Error https://www.youtube.com/watch?v=QvYlXT8nWcE: Unable to open URL: https://www.youtube.com/watch?v=QvYlXT8nWcE (429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DQvYlXT8nWcE&q=EgQDKp19GOurqNkGIjBwBKOuRmOZgPSJL9yoxuxyiz_1njc8lNxSFdFqixhs3sUQ0O0RbdYwLfebPWWiqUkyAnJSWgFDYJfBhqTmxq-P9gE)
-2026-12-22 06:17:16,387 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
+2026-12-22 16:34:37,387 - debug - URL Streams https://www.youtube.com/@Coulthard_Channel/live: {}
+2026-12-22 16:34:38,321 - debug - URL Streams https://www.youtube.com/watch?v=QvYlXT8nWcE: {}
+2026-12-22 16:34:38,964 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
